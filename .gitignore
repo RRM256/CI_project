@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated output (recreated by running the scripts)
+figures/
+results/
+report/
+
+# Planning notes
+implementation_plan.md
+
+# macOS
+.DS_Store
